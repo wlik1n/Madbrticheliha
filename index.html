@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kaoutar ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Georgia', serif;
+            background: linear-gradient(to bottom, #ffe6f0, #fff);
+            color: #4a1c2f;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        header {
+            padding: 80px 20px;
+            background: #ffb6c1;
+            color: white;
+            position: relative;
+        }
+
+        header h1 {
+            font-size: 3.2em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.4em;
+            font-style: italic;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            font-size: 2.3em;
+            margin-bottom: 20px;
+            color: #c2185b;
+        }
+
+        p {
+            font-size: 1.25em;
+            line-height: 1.9;
+        }
+
+        footer {
+            background: #ffb6c1;
+            color: white;
+            padding: 40px;
+            font-size: 1.2em;
+        }
+
+        /* Floating hearts animation */
+        .heart {
+            position: fixed;
+            bottom: -20px;
+            font-size: 20px;
+            animation: floatUp 8s linear infinite;
+            opacity: 0.8;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) translateX(0);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100vh) translateX(50px);
+                opacity: 0;
+            }
+        }
+
+        /* Cute fade-in animation */
+        .fade {
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+<!-- 🎷 Soft Jazz Music -->
+<audio autoplay loop>
+    <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_3c7d6b47c5.mp3" type="audio/mpeg">
+</audio>
+
+<header class="fade">
+    <h1>Kaoutar ❤️</h1>
+    <p>You are my favorite feeling</p>
+</header>
+
+<section class="fade">
+    <h2>Your Beauty</h2>
+    <p>
+        Kaoutar, your beauty is not loud, yet it captures everything.
+        It lives in the way you smile, in the calm of your presence,
+        and in the warmth you bring without even trying.
+        You are beautiful in a way that feels real, natural, and unforgettable.
+    </p>
+</section>
+
+<section class="fade">
+    <h2>Your Hair</h2>
+    <p>
+        Your hair is poetry in motion.
+        Every strand feels like it carries softness, elegance, and grace.
+        When it moves, it dances quietly, and I could watch it forever.
+    </p>
+</section>
+
+<section class="fade">
+    <h2>Your Eyes</h2>
+    <p>
+        Your eyes are my favorite place to get lost.
+        They hold kindness, depth, and a mystery that pulls me closer every time.
+        One look from you says more than a thousand words ever could.
+    </p>
+</section>
+
+<section class="fade">
+    <h2>Your Body</h2>
+    <p>
+        Your body is beautiful not just in shape, but in the way it carries you.
+        It reflects confidence, softness, and strength all at once.
+        Everything about you feels perfectly you — and that’s what makes it perfect.
+    </p>
+</section>
+
+<section class="fade">
+    <h2>Your Soul</h2>
+    <p>
+        But what makes you truly special is your soul.
+        Your heart, your kindness, your way of caring —
+        that is the beauty that stays, the beauty that matters the most.
+        You are rare, Kaoutar, and I am grateful for you.
+    </p>
+</section>
+
+<footer>
+    Made with love 💕  
+    Just for you, Kaoutar 🌸
+</footer>
+
+<!-- Floating hearts -->
+<script>
+    function createHeart() {
+        const heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = Math.random() * 20 + 15 + "px";
+        heart.style.animationDuration = Math.random() * 4 + 6 + "s";
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 8000);
+    }
+
+    setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
